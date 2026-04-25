@@ -323,14 +323,4 @@ It DOES:
 
 * Control how browser interacts with your app
 
----
 
-# 🚀 If you want next level
-
-I can show you:
-
-* 🔥 Real XSS attack demo (before/after helmet)
-* 🔥 CSP breaking React and how to fix it
-* 🔥 Full production security checklist (used in companies)
-
-Just tell me 👍
