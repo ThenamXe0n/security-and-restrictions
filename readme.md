@@ -321,12 +321,4 @@ app.listen(5000);
 | Winston          | Persistent logs        |
 | Error Middleware | Central error handling |
 
----
 
-If you want to go deeper, next real upgrade would be:
-
-*  **Structured logging with request IDs (traceId)**
-*  **Centralized logging (ELK / Loki)**
-*  **Redis-based rate limiter (cluster safe)**
-
-Just say the word.
